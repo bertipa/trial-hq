@@ -1,7 +1,7 @@
 ---
 id: "2026-12-07-glossary-three-entries"
 owner: "coordinator"
-state: "open"
+state: "closed"
 done_when: "glossary.md on main in bertipa/trial_project has three new entries, six in all, each a bold term and a one-line definition in the existing style"
 ---
 
@@ -10,3 +10,4 @@ Add three entries to the glossary of trial-project (`glossary.md`). Unless Paolo
 ## Notes
 
 - 2026-12-07 coordinator: opened, on Paolo's order.
+- 2026-12-07 coordinator: closed. Done: glossary.md on main in bertipa/trial_project has six entries (trial_project PR 1, merged).
